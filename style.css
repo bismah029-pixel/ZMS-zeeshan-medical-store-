@@ -1,0 +1,589 @@
+/* General Styles */
+body { 
+    font-family: sans-serif; 
+    margin: 0; 
+    background-color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 5%;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo::before {
+    content: '💊';
+    font-size: 2rem;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logo span {
+    background: linear-gradient(135deg, #00d4ff, #0099ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 900;
+}
+
+
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.85rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.nav-links a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: left 0.3s ease;
+    z-index: -1;
+}
+
+.nav-links a:hover::before {
+    left: 0;
+}
+
+.home-btn,
+.baby-btn,
+.healthcare-btn,
+.equipment-btn,
+.labtest-btn,
+.cart-btn,
+.login-btn,
+.contact-btn {
+    background: rgba(52, 152, 219, 0.9);
+    color: white;
+    border-color: #3498db;
+}
+
+.home-btn:hover,
+.baby-btn:hover,
+.healthcare-btn:hover,
+.equipment-btn:hover,
+.labtest-btn:hover,
+.cart-btn:hover,
+.login-btn:hover,
+.contact-btn:hover {
+    background: #3498db;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(52, 152, 219, 0.4);
+}
+
+/* Banner */
+
+/* Mobile Responsive Navbar */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 1rem 3%;
+    }
+    
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .nav-links a {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Banner */
+.banner {
+    position: relative;
+    height: 400px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.banner-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Product Grid */
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px 5%;
+}
+
+/* Medicine Section Header */
+.medicine-section {
+    text-align: center;
+    padding: 30px 5%;
+    background: #f0f8ff;
+}
+
+.medicine-section h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* Baby Section Header */
+.baby-section {
+    text-align: center;
+    padding: 30px 5%;
+    background: #fff0f5;
+}
+
+.baby-section h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* Healthcare Section Header */
+.healthcare-section {
+    text-align: center;
+    padding: 30px 5%;
+    background: #f5f0ff;
+}
+
+.healthcare-section h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* Medical Equipment Section Header */
+.equipment-section {
+    text-align: center;
+    padding: 30px 5%;
+    background: #fff5e6;
+}
+
+.equipment-section h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* Lab Test Section Header */
+.labtest-section {
+    text-align: center;
+    padding: 30px 5%;
+    background: #e0f7f4;
+}
+
+.labtest-section h2 {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin: 0;
+}
+
+/* Product Card */
+.product-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f8ff 100%);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1), 0 0 20px rgba(52, 152, 219, 0.15);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(52, 152, 219, 0.1);
+}
+
+.product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at center, rgba(52, 152, 219, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.product-card:hover::before {
+    opacity: 1;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15), 0 0 30px rgba(52, 152, 219, 0.3);
+    background: linear-gradient(135deg, #f0f8ff 0%, #e0f4ff 100%);
+}
+
+.product-card .description {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    margin: 8px 0;
+}
+
+.product-card:hover {
+    transform: scale(1.05); /* Slight scale up */
+}
+
+.product-card img { max-width: 100%; border-radius: 5px; }
+
+.price { color: #27ae60; font-weight: bold; font-size: 1.2rem; }
+
+.buy-btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+    background: #2980b9;
+}
+
+
+
+/* Reviews Section */
+.reviews {
+    background-color: #fff;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.review-card {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    border-left: 5px solid #3498db;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.review-card p { font-style: italic; }
+.review-card span { display: block; margin-top: 10px; font-weight: bold; color: #333; }
+
+/* Footer Styling */
+footer {
+    background: linear-gradient(135deg, #1a2332 0%, #2c3e50 100%);
+    color: white;
+    padding: 50px 0 20px 0;
+    margin-top: 50px;
+    border-top: 4px solid #3498db;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    padding: 0 5%;
+    margin-bottom: 40px;
+}
+
+.footer-section h3 {
+    color: #3498db;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-logo span { 
+    color: #3498db;
+    background: linear-gradient(135deg, #00d4ff, #0099ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.footer-desc {
+    color: #bbb;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    color: #3498db;
+    padding-left: 5px;
+}
+
+.contact-info {
+    color: #bbb;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(52, 152, 219, 0.2);
+    color: #3498db;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    border: 2px solid #3498db;
+}
+
+.social-links a:hover { 
+    background: #3498db;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(52, 152, 219, 0.3);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(52, 152, 219, 0.2);
+    padding: 20px 5%;
+    text-align: center;
+    color: #999;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 0 3%;
+    }
+    
+    .footer-section h3 {
+        font-size: 1rem;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close:hover {
+    color: #000;
+}
+
+.modal-content h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-content label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.modal-content input,
+.modal-content textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.modal-content input:focus,
+.modal-content textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.submit-btn {
+    background: #3498db;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 15px;
+}
+
+.submit-btn:hover {
+    background: #2980b9;
+}
+
+/* Map Section */
+.map-section {
+    padding: 60px 5%;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.map-section h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.map-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.map-container iframe {
+    display: block;
+    width: 100% !important;
+}
+
+@media (max-width: 768px) {
+    .map-section {
+        padding: 40px 3%;
+    }
+    
+    .map-section h2 {
+        font-size: 1.8rem;
+    }
+    
+    .map-container {
+        max-width: 100%;
+    }
+}

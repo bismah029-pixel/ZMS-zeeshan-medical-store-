@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeeshan Medical Store - Quality Medicines & Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"> <span>ZMS</span></div>
+        <div class="nav-links">
+            <a href="#" class="home-btn">🏠 Home</a>
+            <a href="#babies" class="baby-btn">👶 Baby Products</a>
+            <a href="#healthcare" class="healthcare-btn">⚕️ Healthcare</a>
+            <a href="#equipment" class="equipment-btn">🔧 Medical Equipment</a>
+            <a href="#labtest" class="labtest-btn">🧪 Lab Test</a>
+            <a href="#" class="cart-btn" onclick="openCart(); return false;">🛒 Cart</a>
+            <a href="#" class="login-btn" onclick="openLogin(); return false;">🔐 Login</a>
+            <a href="#" class="contact-btn" onclick="openContact(); return false;">📞 Contact</a>
+        </div>
+    </nav>
+
+    <header class="banner">
+        <img src="https://via.placeholder.com/1200x400/3498db/ffffff?text=Medical+Store" alt="Medicine Banner" class="banner-image">
+        <div class="banner-content">
+            <h1>Welcome to Zeeshan Medical Store</h1>
+            <p>Your trusted source for quality medicines and healthcare!</p>
+        </div>
+    </header>
+
+    <section id="medicines" class="medicine-section">
+        <h2>Daily Use Medicines</h2>
+    </section>
+
+    <main class="product-container">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/3498db/ffffff?text=Paracetamol" alt="Paracetamol">
+            <h3>Paracetamol</h3>
+            <p class="description">Pain reliever & fever reducer</p>
+            <p class="price">$5.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/e74c3c/ffffff?text=Aspirin" alt="Aspirin">
+            <h3>Aspirin</h3>
+            <p class="description">Heart health & pain relief</p>
+            <p class="price">$4.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/9b59b6/ffffff?text=Cough+Syrup" alt="Cough Syrup">
+            <h3>Cough Syrup</h3>
+            <p class="description">Effective cough & cold relief</p>
+            <p class="price">$6.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/f39c12/ffffff?text=Antacid" alt="Antacid">
+            <h3>Antacid Tablets</h3>
+            <p class="description">Heartburn & indigestion relief</p>
+            <p class="price">$3.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/e74c3c/ffffff?text=Vitamin+C" alt="Vitamin C">
+            <h3>Vitamin C</h3>
+            <p class="description">Immune system booster</p>
+            <p class="price">$7.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/3498db/ffffff?text=Ibuprofen" alt="Ibuprofen">
+            <h3>Ibuprofen</h3>
+            <p class="description">Anti-inflammatory pain relief</p>
+            <p class="price">$6.49</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/27ae60/ffffff?text=Antibiotic+Cream" alt="Antibiotic Cream">
+            <h3>Antibiotic Cream</h3>
+            <p class="description">Wound healing & infection prevention</p>
+            <p class="price">$5.49</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/9b59b6/ffffff?text=Multivitamins" alt="Multivitamins">
+            <h3>Multivitamins</h3>
+            <p class="description">Daily nutritional supplement</p>
+            <p class="price">$8.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+    </main>
+
+    <section id="babies" class="baby-section">
+        <h2>Baby Products</h2>
+    </section>
+
+    <main class="product-container">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ff69b4/ffffff?text=Baby+Diapers" alt="Baby Diapers">
+            <h3>Baby Diapers</h3>
+            <p class="description">Soft & comfortable diaper pack</p>
+            <p class="price">$12.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ff85c0/ffffff?text=Baby+Formula" alt="Baby Formula">
+            <h3>Baby Formula</h3>
+            <p class="description">Nutritious infant formula</p>
+            <p class="price">$15.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ffa0d2/ffffff?text=Baby+Bottles" alt="Baby Bottles">
+            <h3>Baby Bottles Set</h3>
+            <p class="description">Safe & durable feeding bottles</p>
+            <p class="price">$9.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ffb3d9/ffffff?text=Baby+Wipes" alt="Baby Wipes">
+            <h3>Baby Wipes</h3>
+            <p class="description">Gentle & hypoallergenic wipes</p>
+            <p class="price">$7.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ffc6e0/ffffff?text=Baby+Lotion" alt="Baby Lotion">
+            <h3>Baby Lotion</h3>
+            <p class="description">Moisturizing & soft skin care</p>
+            <p class="price">$6.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ffd9e7/ffffff?text=Baby+Shampoo" alt="Baby Shampoo">
+            <h3>Baby Shampoo</h3>
+            <p class="description">Mild & tear-free shampoo</p>
+            <p class="price">$5.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ffecf1/ffffff?text=Baby+Stroller" alt="Baby Stroller">
+            <h3>Baby Stroller</h3>
+            <p class="description">Lightweight & foldable stroller</p>
+            <p class="price">$79.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ffe0f0/ffffff?text=Baby+Car+Seat" alt="Baby Car Seat">
+            <h3>Baby Car Seat</h3>
+            <p class="description">Safe & certified car seat</p>
+            <p class="price">$99.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+    </main>
+
+    <section id="healthcare" class="healthcare-section">
+        <h2>Healthcare Products</h2>
+    </section>
+
+    <main class="product-container">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/2c3e50/ffffff?text=BP+Monitor" alt="Blood Pressure Monitor">
+            <h3>Blood Pressure Monitor</h3>
+            <p class="description">Digital BP monitor with display</p>
+            <p class="price">$29.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/c0392b/ffffff?text=Thermometer" alt="Thermometer">
+            <h3>Digital Thermometer</h3>
+            <p class="description">Non-contact infrared thermometer</p>
+            <p class="price">$14.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/e67e22/ffffff?text=Oximeter" alt="Pulse Oximeter">
+            <h3>Pulse Oximeter</h3>
+            <p class="description">Oxygen level & heart rate monitor</p>
+            <p class="price">$24.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/16a085/ffffff?text=Bandage" alt="Elastic Bandage">
+            <h3>Elastic Bandage Roll</h3>
+            <p class="description">Support & compression bandage</p>
+            <p class="price">$8.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/8e44ad/ffffff?text=First+Aid+Kit" alt="First Aid Kit">
+            <h3>First Aid Kit</h3>
+            <p class="description">Complete home first aid kit</p>
+            <p class="price">$18.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/f1c40f/ffffff?text=Heating+Pad" alt="Heating Pad">
+            <h3>Electric Heating Pad</h3>
+            <p class="description">Pain relief heating pad</p>
+            <p class="price">$22.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/34495e/ffffff?text=Massage+Gun" alt="Massage Gun">
+            <h3>Portable Massage Gun</h3>
+            <p class="description">Muscle relaxation & recovery</p>
+            <p class="price">$35.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/d35400/ffffff?text=Glucose+Meter" alt="Glucose Meter">
+            <h3>Glucose Meter Kit</h3>
+            <p class="description">Blood sugar testing kit</p>
+            <p class="price">$32.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+    </main>
+
+    <section id="equipment" class="equipment-section">
+        <h2>Medical Equipment</h2>
+    </section>
+
+    <main class="product-container">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/3498db/ffffff?text=Stethoscope" alt="Stethoscope">
+            <h3>Professional Stethoscope</h3>
+            <p class="description">Dual-head stethoscope for doctors</p>
+            <p class="price">$45.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/e74c3c/ffffff?text=Syringe+Set" alt="Syringe">
+            <h3>Medical Syringe Set</h3>
+            <p class="description">Sterile syringes with needles</p>
+            <p class="price">$12.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/9b59b6/ffffff?text=O2+Concentrator" alt="Oxygen Concentrator">
+            <h3>Oxygen Concentrator</h3>
+            <p class="description">Home oxygen delivery system</p>
+            <p class="price">$199.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/1abc9c/ffffff?text=Nebulizer" alt="Nebulizer">
+            <h3>Portable Nebulizer</h3>
+            <p class="description">Compact aerosol delivery device</p>
+            <p class="price">$48.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/27ae60/ffffff?text=Wheelchair" alt="Wheelchair">
+            <h3>Manual Wheelchair</h3>
+            <p class="description">Lightweight folding wheelchair</p>
+            <p class="price">$159.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/c0392b/ffffff?text=Walker+Frame" alt="Walking Frame">
+            <h3>Adjustable Walker Frame</h3>
+            <p class="description">Mobility support frame</p>
+            <p class="price">$39.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/f39c12/ffffff?text=Crutches" alt="Crutches">
+            <h3>Adjustable Crutches</h3>
+            <p class="description">Aluminum mobility crutches</p>
+            <p class="price">$29.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/2980b9/ffffff?text=Collar" alt="Cervical Collar">
+            <h3>Cervical Collar</h3>
+            <p class="description">Neck support brace</p>
+            <p class="price">$19.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+    </main>
+
+    <section id="labtest" class="labtest-section">
+        <h2>Lab Test Kits</h2>
+    </section>
+
+    <main class="product-container">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/e67e22/ffffff?text=COVID+Test" alt="COVID Test">
+            <h3>COVID-19 Test Kit</h3>
+            <p class="description">Rapid antigen test kit (5 tests)</p>
+            <p class="price">$24.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/16a085/ffffff?text=Flu+Test" alt="Flu Test">
+            <h3>Flu Test Kit</h3>
+            <p class="description">Influenza rapid test (3 tests)</p>
+            <p class="price">$18.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/8e44ad/ffffff?text=Cholesterol" alt="Cholesterol Test">
+            <h3>Cholesterol Test Kit</h3>
+            <p class="description">Home lipid panel test</p>
+            <p class="price">$34.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/f1c40f/ffffff?text=Urinalysis" alt="Urinalysis">
+            <h3>Urinalysis Test Kit</h3>
+            <p class="description">Complete urine test strips (50)</p>
+            <p class="price">$16.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/3498db/ffffff?text=Allergy+Test" alt="Allergy Test">
+            <h3>Allergy Test Kit</h3>
+            <p class="description">Home allergen screening</p>
+            <p class="price">$27.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/ff69b4/ffffff?text=Pregnancy" alt="Pregnancy Test">
+            <h3>Pregnancy Test Strips</h3>
+            <p class="description">Sensitive pregnancy tests (10)</p>
+            <p class="price">$9.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/2c3e50/ffffff?text=Thyroid+Test" alt="Thyroid Test">
+            <h3>Thyroid Function Test</h3>
+            <p class="description">TSH & thyroid panel test</p>
+            <p class="price">$42.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x300/d35400/ffffff?text=STI+Test" alt="STI Test">
+            <h3>STI Test Kit</h3>
+            <p class="description">Comprehensive screening kit</p>
+            <p class="price">$39.99</p>
+            <button class="buy-btn">Buy Now</button>
+        </div>
+    </main>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>🛒 Shopping Cart</h2>
+            <div id="cartItems">
+                <p style="text-align: center; color: #7f8c8d;">Your cart is empty</p>
+            </div>
+            <div id="cartTotal" style="display: none; margin-top: 20px; border-top: 2px solid #ddd; padding-top: 10px;">
+                <h3>Total: $<span id="totalPrice">0.00</span></h3>
+                <button class="submit-btn" style="width: 100%; margin-top: 10px;">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLogin()">&times;</span>
+            <h2>🔐 Login / Sign In</h2>
+            <form>
+                <label for="loginEmail">Email:</label>
+                <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                <label for="loginPassword">Password:</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                <button type="submit" class="submit-btn">Login</button>
+                <p style="text-align: center; margin-top: 15px;">Don't have an account? <a href="#" style="color: #3498db;">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeContact()">&times;</span>
+            <h2>📞 Contact Us</h2>
+            <form>
+                <label for="contactName">Full Name:</label>
+                <input type="text" id="contactName" placeholder="Enter your full name" required>
+                <label for="contactEmail">Email:</label>
+                <input type="email" id="contactEmail" placeholder="Enter your email" required>
+                <label for="contactSubject">Subject:</label>
+                <input type="text" id="contactSubject" placeholder="Enter subject" required>
+                <label for="contactMessage">Message:</label>
+                <textarea id="contactMessage" placeholder="Enter your message" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            <div style="margin-top: 20px; padding-top: 20px; border-top: 2px solid #ddd;">
+                <p><strong>📧 Email:</strong> support@zms.com</p>
+                <p><strong>📞 Phone:</strong> 1-800-MEDICAL (1-800-634-2225)</p>
+                <p><strong>📍 Address:</strong> 123 Medical Street, Healthcare City, HC 12345</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <section class="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review-container">
+        <div class="review-card">
+            <p>"Great quality products and fast shipping!"</p>
+            <span>- Alex J. ★★★★★</span>
+        </div>
+        <div class="review-card">
+            <p>"The best prices I've found online so far."</p>
+            <span>- Sarah K. ★★★★☆</span>
+        </div>
+        <div class="review-card">
+            <p>"Excellent customer service. Highly recommend!"</p>
+            <span>- Mike R. ★★★★★</span>
+        </div>
+    </div>
+</section>
+
+<section class="map-section">
+    <h2>Find Us Here</h2>
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3620.5850717891676!2d72.49898752343763!3d23.069843808088978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84d5c5c5c5c5%3A0x5c5c5c5c5c5c5c5c!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <div class="footer-logo">💊 <span>ZMS</span></div>
+            <p class="footer-desc">Your trusted partner for quality medicines and healthcare products.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#medicines">Medicines</a></li>
+                <li><a href="#babies">Baby Products</a></li>
+                <li><a href="#healthcare">Healthcare</a></li>
+                <li><a href="#equipment">Medical Equipment</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Shipping Info</a></li>
+                <li><a href="#">Returns</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p class="contact-info">📧 support@zms.com</p>
+            <p class="contact-info">📞 +91-XXXXX-XXXXX</p>
+            <p class="contact-info">📍 Ahmedabad, Gujarat</p>
+            <div class="social-links">
+                <a href="#">f</a>
+                <a href="#">in</a>
+                <a href="#">tw</a>
+                <a href="#">ig</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Zeeshan Medical Store. All rights reserved. | Designed with ❤️ by ZMS</p>
+    </div>
+</footer>
+</body>
+</html>
